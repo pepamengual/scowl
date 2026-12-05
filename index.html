@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Replaced by `flutter build web --base-href`, e.g. /scowl/ on
+       GitHub Pages (tool/build_web.ps1). -->
+  <base href="/scowl/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Scowl: puzzle games by Flummox.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1E2A4A">
+
+  <!-- Installed from Safari's Share > Add to Home Screen, the app opens
+       full screen with its own name and icon. -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Scowl">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Scowl</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    /* Dark while the app loads, in both themes (no white flash before the
+       first frame; docs/GDD.md 6). */
+    html, body { margin: 0; background: #111827; }
+
+    /* Install bar (docs/GDD.md 7, "Install button"): shown in a browser
+       only, on every visit until the app is installed; closing it hides it
+       until the page is opened again. */
+    #install-bar, #install-guide, #friend-card {
+      position: fixed; left: 12px; right: 12px; z-index: 1000;
+      bottom: calc(12px + env(safe-area-inset-bottom));
+      display: none; box-sizing: border-box;
+      font: 16px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #FFFFFF; background: #1E2A4A;
+      border-radius: 16px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.25);
+    }
+    #install-bar { align-items: center; gap: 8px; padding: 8px 8px 8px 16px; }
+    #install-bar.shown, #install-guide.shown, #friend-card.shown { display: flex; }
+    /* Only on Home: the app marks the page "away" while a game's menu or a
+       puzzle is open, so the bar never covers their controls. */
+    body.away #install-bar, body.away #install-guide { display: none; }
+    #install-bar img { width: 32px; height: 32px; border-radius: 8px; }
+    #install-bar span { flex: 1; font-weight: 600; }
+    .install-action {
+      min-height: 48px; padding: 0 20px; border: 0; border-radius: 24px;
+      font: inherit; font-weight: 700; color: #1E2A4A; background: #2DD4A0;
+      cursor: pointer;
+    }
+    .install-close {
+      width: 48px; height: 48px; border: 0; border-radius: 24px;
+      font-size: 22px; color: #FFFFFF; background: transparent; cursor: pointer;
+    }
+    #install-guide { flex-direction: column; gap: 14px; padding: 20px; }
+    #install-guide strong { font-size: 18px; }
+    #install-guide ol { margin: 0; padding-left: 22px; }
+    #install-guide li { margin: 6px 0; }
+    #install-guide svg { width: 22px; height: 22px; vertical-align: -5px; margin: 0 2px; }
+    #install-guide .install-action { align-self: flex-end; }
+
+    /* Friend link opened in Safari on an iPhone (docs/GDD.md 8, "Friend
+       links"): links never open the home-screen app there. */
+    #friend-card { flex-direction: column; gap: 14px; padding: 20px; z-index: 1001; }
+    #friend-card strong { font-size: 18px; }
+    #friend-card p { margin: 0; }
+    #friend-card .buttons { display: flex; gap: 8px; justify-content: flex-end; }
+    .friend-secondary {
+      min-height: 48px; padding: 0 16px; border: 0; border-radius: 24px;
+      font: inherit; font-weight: 600; color: #FFFFFF; background: transparent;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="install-bar" role="region" aria-label="Install">
+    <img src="icons/Icon-192.png" alt="">
+    <span data-text="title"></span>
+    <button class="install-action" data-text="install"></button>
+    <button class="install-close" aria-label="Close">✕</button>
+  </div>
+  <div id="install-guide" role="dialog" aria-modal="false">
+    <strong data-text="guideTitle"></strong>
+    <ol>
+      <li><span data-text="step1"></span>
+        <svg class="apple" viewBox="0 0 24 24" fill="none" stroke="#2DD4A0" stroke-width="2"
+             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v12M8 7l4-4 4 4"/>
+          <path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/>
+        </svg>
+        <svg class="android" viewBox="0 0 24 24" fill="#2DD4A0" aria-hidden="true">
+          <circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/>
+        </svg>
+        <span data-text="menu"></span></li>
+      <li data-text="step2"></li>
+    </ol>
+    <button class="install-action" data-text="ok"></button>
+  </div>
+
+  <div id="friend-card" role="dialog" aria-modal="false">
+    <strong data-text="friendTitle"></strong>
+    <p data-text="friendSteps"></p>
+    <div class="buttons">
+      <button class="friend-secondary" data-text="playHere"></button>
+      <button class="install-action" data-text="copy"></button>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      // iPhones and iPads (an iPad can report itself as a Mac with touch).
+      const apple = /iphone|ipad|ipod/i.test(navigator.userAgent) ||
+          (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      const android = /android/i.test(navigator.userAgent);
+      const spanish = (navigator.language || 'en').startsWith('es');
+      const text = spanish ? {
+        title: 'Juega como app', install: 'Instalar', ok: 'Entendido',
+        guideTitle: 'Añadir a pantalla de inicio', step1: 'Pulsa',
+        menu: apple ? 'Compartir' : 'el menú',
+        step2: 'Elige Añadir a pantalla de inicio',
+        friendTitle: 'Mensaje de un amigo',
+        friendSteps: 'Cópialo, abre Scowl desde tu pantalla de inicio y pulsa Pegar de un amigo.',
+        friendCopied: 'Copiado ✓ Ahora abre Scowl desde tu pantalla de inicio y pulsa Pegar de un amigo.',
+        copy: 'Copiar', copied: 'Copiado ✓', playHere: 'Jugar aquí',
+      } : {
+        title: 'Play as an app', install: 'Install', ok: 'OK',
+        guideTitle: apple ? 'Add to Home Screen' : 'Add to Home screen', step1: 'Tap',
+        menu: apple ? 'Share' : 'the menu',
+        step2: apple ? 'Choose Add to Home Screen' : 'Choose Add to Home screen',
+        friendTitle: "A friend's message",
+        friendSteps: 'Copy it, open Scowl from your Home Screen and tap Paste from a friend.',
+        friendCopied: 'Copied ✓ Now open Scowl from your Home Screen and tap Paste from a friend.',
+        copy: 'Copy', copied: 'Copied ✓', playHere: 'Play here',
+      };
+      document.querySelectorAll('[data-text]').forEach((e) => {
+        e.textContent = text[e.dataset.text];
+      });
+      document.querySelector(apple ? '#install-guide .android' : '#install-guide .apple').remove();
+
+      const bar = document.getElementById('install-bar');
+      const guide = document.getElementById('install-guide');
+      const installed = matchMedia('(display-mode: standalone)').matches ||
+          navigator.standalone === true;
+      const hide = () => { bar.classList.remove('shown'); guide.classList.remove('shown'); };
+      if (installed) return;
+
+      // A friend link opened in Safari on an iPhone: Apple never opens the
+      // home-screen app from a link, and that app keeps its own progress.
+      // The link is held back (the app below must not take it yet) and the
+      // player either copies it for Paste from a friend in the app, or
+      // plays it here.
+      const card = document.getElementById('friend-card');
+      const holding = apple && /(^#|&)g=/.test(location.hash);
+      if (holding) {
+        const link = location.href;
+        const hash = location.hash;
+        history.replaceState(null, '', location.pathname + location.search);
+        card.classList.add('shown');
+        const copy = card.querySelector('.install-action');
+        copy.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(link);
+            copy.textContent = text.copied;
+            card.querySelector('p').textContent = text.friendCopied;
+          } catch (_) {}
+        });
+        card.querySelector('.friend-secondary').addEventListener('click', () => {
+          card.classList.remove('shown');
+          bar.classList.add('shown');
+          location.hash = hash; // The app takes it now.
+        });
+      }
+
+      // Phones: always, on every visit (after the friend card, if shown).
+      // Computers: only when the browser offers its install box.
+      if ((apple || android) && !holding) bar.classList.add('shown');
+      let prompt = null; // Chrome and Edge: the system's install box.
+      window.addEventListener('beforeinstallprompt', (event) => {
+        event.preventDefault();
+        prompt = event;
+        bar.classList.add('shown');
+      });
+      window.addEventListener('appinstalled', hide);
+
+      bar.querySelector('.install-action').addEventListener('click', async () => {
+        if (prompt) {
+          const shown = prompt;
+          prompt = null; // A box can be shown only once.
+          shown.prompt();
+          if ((await shown.userChoice).outcome === 'accepted') hide();
+        } else if (apple || android) {
+          // No system box (Safari, or a browser that did not offer one).
+          bar.classList.remove('shown');
+          guide.classList.add('shown');
+        } else {
+          hide();
+        }
+      });
+      guide.querySelector('.install-action').addEventListener('click', () => {
+        guide.classList.remove('shown');
+        bar.classList.add('shown');
+      });
+      // Closed until the page is opened or reloaded again.
+      bar.querySelector('.install-close').addEventListener('click', hide);
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

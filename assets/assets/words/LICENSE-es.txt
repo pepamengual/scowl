@@ -1,0 +1,26 @@
+Spanish word lists (es_common.txt, es_core.txt)
+
+Built by tool/words/build_spanish.dart from:
+
+1. The Spanish spelling dictionary of the RLA-ES project, as distributed by
+   LibreOffice (https://github.com/LibreOffice/dictionaries, folder es/),
+   used under the Mozilla Public License 1.1 (one of its three licences:
+   GPL 3 or later, LGPL 3 or later, MPL 1.1 or later). The word forms come
+   from expanding its roots with its affix rules; accents are removed and
+   names left out. The derived lists are made available under the same
+   licence in this repository.
+   https://www.mozilla.org/en-US/MPL/1.1/
+
+2. FrequencyWords by Hermit Dave (https://github.com/hermitdave/FrequencyWords),
+   Spanish 2018 list (es_50k.txt), word frequencies from OpenSubtitles
+   (http://www.opensubtitles.org/), used only to choose which dictionary
+   words are common. The lists are licensed CC BY-SA 4.0
+   (https://creativecommons.org/licenses/by-sa/4.0/).
+
+3. Offensive words removed using the List of Dirty, Naughty, Obscene and
+   Otherwise Bad Words by Shutterstock (Spanish list), CC BY 4.0
+   (https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words),
+   plus tool/vocabulary/blocklist_extra_es.txt.
+
+To check before release (docs/GDD.md 9): show these notices in the app's
+licences screen, and confirm the licences fit together for the store build.

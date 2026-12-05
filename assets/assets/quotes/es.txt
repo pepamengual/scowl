@@ -1,0 +1,236 @@
+# Spanish quotes for Quote and Enigma: "text|author", one per
+# line. Proverbs (Refrán) and public-domain authors only. Each quote's
+# position is its number in puzzle codes: add new quotes at the end, never
+# reorder, edit or delete a line once the app is released. Check with
+# packages/quote_engine/tool/check_quotes.dart (language es).
+No por mucho madrugar amanece más temprano.|Refrán
+Más vale pájaro en mano que ciento volando.|Refrán
+Camarón que se duerme se lo lleva la corriente.|Refrán
+En boca cerrada no entran moscas.|Refrán
+Ojos que no ven, corazón que no siente.|Refrán
+Quien mucho abarca, poco aprieta.|Refrán
+No hay mal que por bien no venga.|Refrán
+Perro ladrador, poco mordedor.|Refrán
+Cría cuervos y te sacarán los ojos.|Refrán
+Del dicho al hecho hay mucho trecho.|Refrán
+Donde fueres, haz lo que vieres.|Refrán
+Agua que no has de beber, déjala correr.|Refrán
+A falta de pan, buenas son tortas.|Refrán
+Cuando el río suena, agua lleva.|Refrán
+En casa del herrero, cuchillo de palo.|Refrán
+Más sabe el diablo por viejo que por diablo.|Refrán
+No dejes para mañana lo que puedas hacer hoy.|Refrán
+Quien siembra vientos recoge tempestades.|Refrán
+A buen entendedor, pocas palabras bastan.|Refrán
+Más vale solo que mal acompañado.|Refrán
+Ande yo caliente, ríase la gente.|Refrán
+Quien bien te quiere te hará llorar.|Refrán
+Barriga llena, corazón contento.|Refrán
+Cada maestrillo tiene su librillo.|Refrán
+Con la iglesia hemos topado, amigo Sancho.|Refrán
+De noche todos los gatos son pardos.|Refrán
+Hasta el cuarenta de mayo no te quites el sayo.|Refrán
+Lo cortés no quita lo valiente.|Refrán
+Muerto el perro, se acabó la rabia.|Refrán
+Obras son amores, que no buenas razones.|Refrán
+Quien tiene un amigo tiene un tesoro.|Refrán
+Sobre gustos no hay nada escrito.|Refrán
+Una golondrina no hace verano.|Refrán
+A cada cerdo le llega su San Martín.|Refrán
+A grandes males, grandes remedios.|Refrán
+Antes se coge al mentiroso que al cojo.|Refrán
+Cada uno cosecha lo que siembra.|Refrán
+Cuando una puerta se cierra, otra se abre.|Refrán
+Cuentas claras, amistades largas.|Refrán
+De lo que no cuesta, se hace fiesta.|Refrán
+Después de la tempestad viene la calma.|Refrán
+El hombre propone y Dios dispone.|Refrán
+El ojo del amo engorda al caballo.|Refrán
+El que algo quiere, algo le cuesta.|Refrán
+En el término medio está la virtud.|Refrán
+Gato escaldado del agua fría huye.|Refrán
+Las cuentas claras y el chocolate espeso.|Refrán
+Los árboles no dejan ver el bosque.|Refrán
+Mal de muchos, consuelo de tontos.|Refrán
+No hay peor ciego que el que no quiere ver.|Refrán
+No hay peor sordo que el que no quiere oír.|Refrán
+Piensa el ladrón que todos son de su condición.|Refrán
+Quien con niños se acuesta, mojado se levanta.|Refrán
+Quien no se arriesga no cruza el río.|Refrán
+Se dice el pecado, pero no el pecador.|Refrán
+Vísteme despacio, que tengo prisa.|Refrán
+A Dios rogando y con el mazo dando.|Refrán
+A palabras necias, oídos sordos.|Refrán
+A quien Dios se la dé, San Pedro se la bendiga.|Refrán
+Al que no quiere caldo, taza y media.|Refrán
+Cuando el gato no está, los ratones bailan.|Refrán
+El que mucho habla, mucho yerra.|Refrán
+En tierra de ciegos, el tuerto es rey.|Refrán
+Genio y figura hasta la sepultura.|Refrán
+Hablando se entiende la gente.|Refrán
+La cabra siempre tira al monte.|Refrán
+La esperanza es lo último que se pierde.|Refrán
+Más vale ser cabeza de ratón que cola de león.|Refrán
+No se puede estar en misa y repicando.|Refrán
+Ojos que no ven, corazón que no llora.|Refrán
+Quien bien siembra, bien recoge.|Refrán
+Quien no tiene cabeza tiene que tener pies.|Refrán
+Quien parte y reparte, se lleva la mejor parte.|Refrán
+Si quieres paz, prepárate para la guerra.|Refrán
+Tras la tormenta siempre llega la calma.|Refrán
+Un grano no hace granero, pero ayuda al compañero.|Refrán
+Casa con dos puertas mala es de guardar.|Refrán
+Con paciencia se gana el cielo.|Refrán
+Cosa hecha con prisa, cosa de risa.|Refrán
+Cuando a Roma fueres, haz como vieres.|Refrán
+De grandes cenas están las sepulturas llenas.|Refrán
+Del árbol caído todos hacen leña.|Refrán
+Dime de qué presumes y te diré de qué careces.|Refrán
+El agua todo lo limpia, menos las malas lenguas.|Refrán
+El movimiento se demuestra andando.|Refrán
+En la confianza está el peligro.|Refrán
+Hombre prevenido vale por dos.|Refrán
+La mentira tiene las patas muy cortas.|Refrán
+La necesidad aguza el ingenio.|Refrán
+Libro cerrado no saca letrado.|Refrán
+Los niños y los locos dicen las verdades.|Refrán
+Manos frías, corazón caliente.|Refrán
+Más vale un toma que dos te daré.|Refrán
+Mientras hay vida, hay esperanza.|Refrán
+No hay bien ni mal que cien años dure.|Refrán
+No hay que ahogarse en un vaso de agua.|Refrán
+Nunca es tarde si la dicha es buena.|Refrán
+Oveja que bala, bocado que pierde.|Refrán
+Pan para hoy y hambre para mañana.|Refrán
+Quien busca el peligro, en él perece.|Refrán
+Quien hace un cesto hace ciento.|Refrán
+Todos los caminos llevan a Roma.|Refrán
+Vale más una imagen que mil palabras.|Refrán
+Vísteme despacio que tengo prisa, decía el sabio.|Refrán
+Más vale una vez colorado que ciento amarillo.|Refrán
+Más vale callar que mal hablar.|Refrán
+Más vale poco y bueno que mucho y malo.|Refrán
+Más vale ir solo que mal acompañado por el camino.|Refrán
+Quien mucho duerme, poco aprende.|Refrán
+Quien no sabe, es como quien no ve.|Refrán
+El que es buen gallo en cualquier gallinero canta.|Refrán
+En martes, ni te cases ni te embarques.|Refrán
+Febrerillo el loco, con sus días veintiocho.|Refrán
+Cuando marzo mayea, mayo marcea.|Refrán
+Las mañanitas de abril son muy dulces de dormir.|Refrán
+En enero, el gato en celo y el perro en el brasero.|Refrán
+Noviembre acaba el año del labrador.|Refrán
+En invierno, el sol es buen amigo.|Refrán
+Cielo empedrado, suelo mojado.|Refrán
+Arco iris al mediodía, llueve todo el día.|Refrán
+Árbol que nace torcido jamás su tronco endereza.|Refrán
+Quien planta un árbol, piensa en sus nietos.|Refrán
+El buen paño en el arca se vende.|Refrán
+Al buen pagador no le duelen prendas.|Refrán
+Dar gato por liebre es cosa de pillos.|Refrán
+Ladrón que roba a ladrón tiene cien años de perdón.|Refrán
+La verdad, como el aceite, siempre sale a flote.|Refrán
+La verdad adelgaza pero no quiebra.|Refrán
+Quien dice la verdad ni peca ni miente.|Refrán
+Las palabras se las lleva el viento.|Refrán
+Palabra dada, palabra sagrada.|Refrán
+Quien mucho promete, poco cumple.|Refrán
+Dios los cría y ellos se juntan.|Refrán
+Los amigos de mis amigos son mis amigos.|Refrán
+En la cárcel y en la cama se conocen los amigos.|Refrán
+Amigo en la adversidad es amigo de verdad.|Refrán
+Donde hubo fuego, cenizas quedan.|Refrán
+El amor es ciego, pero los vecinos no.|Refrán
+Lo que se aprende en la cuna, siempre dura.|Refrán
+Árbol que crece torcido nunca su tronco endereza.|Refrán
+Lo que bien se aprende, nunca se olvida.|Refrán
+Leer sin entender es como cazar sin coger.|Refrán
+El que lee mucho y anda mucho, ve mucho y sabe mucho.|Miguel de Cervantes
+Cada uno es artífice de su ventura.|Miguel de Cervantes
+Donde una puerta se cierra, otra se abre.|Miguel de Cervantes
+La libertad es uno de los más preciosos dones.|Miguel de Cervantes
+Lo bueno, si breve, dos veces bueno.|Baltasar Gracián
+Más valen quintaesencias que fárragos.|Baltasar Gracián
+Poderoso caballero es don Dinero.|Francisco de Quevedo
+Toda la vida es sueño, y los sueños, sueños son.|Pedro Calderón de la Barca
+Hombres necios que acusáis a la mujer sin razón.|Sor Juana Inés de la Cruz
+Cualquiera tiempo pasado fue mejor.|Jorge Manrique
+Los suspiros son aire y van al aire.|Gustavo Adolfo Bécquer
+Quien no ha visto Sevilla no ha visto maravilla.|Refrán
+Quien fue a Sevilla perdió su silla.|Refrán
+Madrid, castillo famoso, que al rey moro alivia el miedo.|Refrán
+Cada cual en su casa y Dios en la de todos.|Refrán
+Casa que el sol no visita, el médico la frecuenta.|Refrán
+Comer y rascar, todo es empezar.|Refrán
+Una manzana al día, el médico en la lejanía.|Refrán
+Con pan y vino se anda el camino.|Refrán
+Panza llena no cree en hambre ajena.|Refrán
+Errar es humano, perdonar es divino.|Refrán
+No hay mejor maestro que el tiempo.|Refrán
+El tiempo pone a cada uno en su lugar.|Refrán
+Tiempo al tiempo, que todo llega.|Refrán
+Cada cosa a su tiempo y los nabos en adviento.|Refrán
+Con el tiempo y una caña, hasta los verdes se pescan.|Refrán
+No hay día sin noche, ni noche sin día.|Refrán
+Grano a grano llena la gallina el buche.|Refrán
+Poco a poco hila la vieja el copo.|Refrán
+Piedra que rueda no cría musgo.|Refrán
+Más vale andar que estar sentado esperando.|Refrán
+El trabajo bien hecho no tiene prisa.|Refrán
+El trabajo es la mejor medicina.|Refrán
+La pereza es la madre de todos los vicios.|Refrán
+El ocio es la madre de todos los vicios.|Refrán
+Manos que no dais, ¿qué esperáis?|Refrán
+Quien no trabaja de joven, trabaja de viejo.|Refrán
+De joven aprendiz, de viejo maestro.|Refrán
+Juventud, divino tesoro, que te vas para no volver.|Rubén Darío
+La vejez es la edad de la sabiduría.|Refrán
+Viejo es el viento y todavía sopla.|Refrán
+Cada maestro tiene su librito y cada casa su cuadrito.|Refrán
+En casa del pobre, poco dura la alegría.|Refrán
+Más vale honra sin barcos que barcos sin honra.|Refrán
+Pagar y morir, lo más tarde posible.|Refrán
+A buen fin no hay mal principio.|Refrán
+Bien empieza quien bien acaba.|Refrán
+Al mal tiempo, buena cara y paciencia.|Refrán
+Buena cara al mal tiempo, que todo pasa.|Refrán
+Al que al cielo escupe, en la cara le cae.|Refrán
+El que siembra cosecha, y el que no, mira.|Refrán
+Siembra buenas obras y recogerás buenos frutos.|Refrán
+De aquellos polvos vienen estos lodos.|Refrán
+Cada uno sabe dónde le aprieta el zapato.|Refrán
+Cada uno en su casa y Dios en la de todos.|Refrán
+Como es el padre, así son los hijos.|Refrán
+Los hijos de mis hijas, mis nietos son.|Refrán
+Quien a los suyos se parece, honra merece.|Refrán
+Quien bien te quiere, bien te cuida.|Refrán
+Quien con lobos anda, a aullar se enseña.|Refrán
+Una buena acción nunca se pierde.|Refrán
+Es de bien nacidos ser agradecidos.|Refrán
+Es de sabios cambiar de opinión.|Refrán
+Por preguntar no se pierde nada.|Refrán
+Más vale una pregunta tonta que un error grande.|Refrán
+El silencio es oro y la palabra plata.|Refrán
+Antes de hablar, piensa lo que vas a decir.|Refrán
+Quien mucho habla, poco acierta.|Refrán
+Habla poco, escucha mucho y no te equivocarás.|Refrán
+En boca del discreto, lo público es secreto.|Refrán
+Lo que se sabe sin decirse se entiende mejor.|Refrán
+No hay secreto que no salga a la luz.|Refrán
+Todo llega para quien sabe esperar.|Refrán
+El que espera, desespera, pero al fin alcanza.|Refrán
+La paciencia es la madre de la ciencia.|Refrán
+Quien tiene paciencia, obtiene lo que desea.|Refrán
+Antes que te cases, mira lo que haces.|Refrán
+Lejos de los ojos, lejos del corazón.|Refrán
+Más vale amar y perder que nunca haber amado.|Refrán
+Quien quiere a Beltrán quiere a su perro.|Refrán
+Quien bien quiere a Pedro no hace mal a su perro.|Refrán
+La fortuna ayuda a los audaces.|Refrán
+Quien nace para martillo del cielo le caen los clavos.|Refrán
+Más vale buena fama que cama dorada.|Refrán
+Lo que el viento se llevó no vuelve.|Refrán
+Aguas mansas, corrientes profundas.|Refrán
+Río revuelto, ganancia de pescadores.|Refrán
+A río revuelto, ganancia de pescadores.|Refrán
+No se pescan truchas a bragas enjutas.|Refrán
